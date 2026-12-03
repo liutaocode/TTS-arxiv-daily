@@ -1,4 +1,4 @@
-## Updated on 2026.12.01
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition**|Yun Chen et.al.|[2612.03742](http://arxiv.org/abs/2612.03742)|null|
+|**2026-12-01**|**Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech**|Haishu Zhao et.al.|[2612.01849](http://arxiv.org/abs/2612.01849)|null|
+|**2026-12-01**|**Exploring Text-to-Speech as a Data Source for Speaker Diarization**|Sofia Kostandian et.al.|[2612.01804](http://arxiv.org/abs/2612.01804)|null|
+|**2026-12-01**|**Can a Voice Change Its Medium? A 0.1%-Parameter Bridge Between Frozen Speech Giants**|Shengjie Chen et.al.|[2612.01594](http://arxiv.org/abs/2612.01594)|null|
+|**2026-12-01**|**Do Fillers Reveal Generator Fingerprints? Shared Traces, Condition Shift and Transfer in Speech Deepfake Attribution**|Tarini Sai Padmanabhuni et.al.|[2612.01053](http://arxiv.org/abs/2612.01053)|null|
+|**2026-12-01**|**UTMOST: A Multi-Task Model for Assessing Emotional Speech Synthesis**|Joonyong Park et.al.|[2612.00824](http://arxiv.org/abs/2612.00824)|null|
+|**2026-11-30**|**LFM3 Technical Report**|Mayank Agarwal et.al.|[2612.00514](http://arxiv.org/abs/2612.00514)|null|
+|**2026-11-30**|**Listenability of Synthetic Speech: On the Effect of Linguistic Registers in Text-to-Speech Input**|Maja Jønck Hjuler et.al.|[2611.40840](http://arxiv.org/abs/2611.40840)|null|
+|**2026-11-28**|**CaDiS: Causal Diffusion Transformer for Streaming Speech Generation**|Baotong Tian et.al.|[2611.38447](http://arxiv.org/abs/2611.38447)|null|
 |**2026-11-27**|**Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis**|Hikaru Asano et.al.|[2611.37197](http://arxiv.org/abs/2611.37197)|null|
 |**2026-11-27**|**WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding**|Jin Sakuma et.al.|[2611.36921](http://arxiv.org/abs/2611.36921)|null|
 |**2026-11-26**|**An evaluation study of consonants in synthetic speech: fricatives stand out**|Sriyugesh Bhyravajjula et.al.|[2611.36516](http://arxiv.org/abs/2611.36516)|null|
@@ -2336,5 +2345,5 @@
 |**2019-05-22**|**Effective parameter estimation methods for an ExcitNet model in generative text-to-speech systems**|Ohsung Kwon et.al.|[1905.08486](http://arxiv.org/abs/1905.08486)|null|
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 
-<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
