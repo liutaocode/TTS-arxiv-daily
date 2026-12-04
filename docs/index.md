@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs**|Haoning Xu et.al.|[2612.06192](http://arxiv.org/abs/2612.06192)|null|
+|**2026-12-03**|**EmoPilot: Label-Free Emotion Cue Prediction for Zero-Shot Text-to-Speech**|Yiyang Chen et.al.|[2612.05671](http://arxiv.org/abs/2612.05671)|null|
+|**2026-12-03**|**Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training**|Hsiao-Ying Huang et.al.|[2612.05670](http://arxiv.org/abs/2612.05670)|null|
+|**2026-12-03**|**Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech**|Bagzhan Karl et.al.|[2612.05410](http://arxiv.org/abs/2612.05410)|null|
+|**2026-12-03**|**Reveal Time Distribution Distillation: Accelerating Masked Diffusion Text to Speech**|Akash Paswan et.al.|[2612.05282](http://arxiv.org/abs/2612.05282)|null|
+|**2026-12-03**|**EduCS: A Mandarin-English Code-Switched Educational Corpus with IPA Annotations for Speech Generation**|Chang Liu et.al.|[2612.05123](http://arxiv.org/abs/2612.05123)|null|
 |**2026-12-02**|**Targeted Data Augmentation and Class-Aware Training for Bilingual Nonverbal Vocalization Recognition**|Yun Chen et.al.|[2612.03742](http://arxiv.org/abs/2612.03742)|null|
 |**2026-12-01**|**Dr.EMO: De-biased Reward Optimization for Emotionally Expressive Text-to-Speech**|Haishu Zhao et.al.|[2612.01849](http://arxiv.org/abs/2612.01849)|null|
 |**2026-12-01**|**Exploring Text-to-Speech as a Data Source for Speaker Diarization**|Sofia Kostandian et.al.|[2612.01804](http://arxiv.org/abs/2612.01804)|null|
