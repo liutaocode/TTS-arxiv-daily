@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**VoXtream3: Efficient Streaming Multilingual TTS**|Nikita Torgashov et.al.|[2612.07804](http://arxiv.org/abs/2612.07804)|null|
+|**2026-12-04**|**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS**|Ilyos Khujayarov et.al.|[2612.07608](http://arxiv.org/abs/2612.07608)|**[link](https://github.com/ilyoskaist/uzbek-tts-data-requirements)**|
+|**2026-12-04**|**Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets**|Nicolas M. Müller et.al.|[2612.07089](http://arxiv.org/abs/2612.07089)|null|
+|**2026-12-04**|**Rethinking Text-First Pretraining for Audio Language Models**|Joosung Lee et.al.|[2612.06721](http://arxiv.org/abs/2612.06721)|null|
+|**2026-12-03**|**AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study**|Mehrdad Naderi et.al.|[2612.06464](http://arxiv.org/abs/2612.06464)|null|
 |**2026-12-03**|**Fast Training, Faster Inference: Mask-Driven Multi-Token Prediction for Speech LLMs**|Haoning Xu et.al.|[2612.06192](http://arxiv.org/abs/2612.06192)|null|
 |**2026-12-03**|**EmoPilot: Label-Free Emotion Cue Prediction for Zero-Shot Text-to-Speech**|Yiyang Chen et.al.|[2612.05671](http://arxiv.org/abs/2612.05671)|null|
 |**2026-12-03**|**Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training**|Hsiao-Ying Huang et.al.|[2612.05670](http://arxiv.org/abs/2612.05670)|null|
