@@ -14,8 +14,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect**|Ariadna Sanchez et.al.|[2612.11353](http://arxiv.org/abs/2612.11353)|null|
+|**2026-12-07**|**UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis**|Chung Tran et.al.|[2612.10625](http://arxiv.org/abs/2612.10625)|null|
+|**2026-12-07**|**Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs**|Chung Tran et.al.|[2612.10604](http://arxiv.org/abs/2612.10604)|null|
+|**2026-12-06**|**Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis**|Zhenqi Jia et.al.|[2612.09697](http://arxiv.org/abs/2612.09697)|null|
+|**2026-12-05**|**Spero-1: An open-weight English text-to-speech system with zero-MOS post-training, defect-gated synthesis, and lossless Triton serving**|Sezgin Saygili et.al.|[2612.08475](http://arxiv.org/abs/2612.08475)|null|
 |**2026-12-04**|**VoXtream3: Efficient Streaming Multilingual TTS**|Nikita Torgashov et.al.|[2612.07804](http://arxiv.org/abs/2612.07804)|null|
-|**2026-12-04**|**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS**|Ilyos Khujayarov et.al.|[2612.07608](http://arxiv.org/abs/2612.07608)|**[link](https://github.com/ilyoskaist/uzbek-tts-data-requirements)**|
+|**2026-12-04**|**How Much Data Does Uzbek Speech Synthesis Need? Fine-Tuning F5-TTS Versus Training VITS**|Ilyos Khujayarov et.al.|[2612.07608](http://arxiv.org/abs/2612.07608)|null|
 |**2026-12-04**|**Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets**|Nicolas M. Müller et.al.|[2612.07089](http://arxiv.org/abs/2612.07089)|null|
 |**2026-12-04**|**Rethinking Text-First Pretraining for Audio Language Models**|Joosung Lee et.al.|[2612.06721](http://arxiv.org/abs/2612.06721)|null|
 |**2026-12-03**|**AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study**|Mehrdad Naderi et.al.|[2612.06464](http://arxiv.org/abs/2612.06464)|null|
