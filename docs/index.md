@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.08
+## Updated on 2026.12.10
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,7 +11,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-07**|**Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect**|Ariadna Sanchez et.al.|[2612.11353](http://arxiv.org/abs/2612.11353)|null|
+|**2026-12-08**|**Streaming Speech Generation over CXL Shared Memory**|Mujahid Al Rafi et.al.|[2612.13683](http://arxiv.org/abs/2612.13683)|null|
+|**2026-12-08**|**Beyond Intelligibility: Minute-Long Lip-to-Speech**|Hayata Yuasa et.al.|[2612.12748](http://arxiv.org/abs/2612.12748)|**[link](https://github.com/yuasaiko/beyond-intelligibility)**|
+|**2026-12-08**|**Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction**|Haoshen Wang et.al.|[2612.12745](http://arxiv.org/abs/2612.12745)|null|
+|**2026-12-07**|**Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS**|Gauri Tripathi et.al.|[2612.12071](http://arxiv.org/abs/2612.12071)|null|
+|**2026-12-05**|**SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing**|Guibin Chen et.al.|[2612.11830](http://arxiv.org/abs/2612.11830)|null|
+|**2026-12-08**|**Examining Phone Interpolation in Text-to-Speech Continua for Speech Perception Research: A Test of the Ganong Effect**|Ariadna Sanchez et.al.|[2612.11353](http://arxiv.org/abs/2612.11353)|null|
 |**2026-12-07**|**UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis**|Chung Tran et.al.|[2612.10625](http://arxiv.org/abs/2612.10625)|null|
 |**2026-12-07**|**Speak Better via Simultaneous Listening and Speaking in Unified Decoder-Only LLMs**|Chung Tran et.al.|[2612.10604](http://arxiv.org/abs/2612.10604)|null|
 |**2026-12-06**|**Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis**|Zhenqi Jia et.al.|[2612.09697](http://arxiv.org/abs/2612.09697)|null|
