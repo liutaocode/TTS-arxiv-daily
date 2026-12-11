@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,8 +11,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**LongCat-AudioDiT2: Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS**|Detai Xin et.al.|[2612.16022](http://arxiv.org/abs/2612.16022)|null|
+|**2026-12-09**|**Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters**|Haoran Wu et.al.|[2612.15798](http://arxiv.org/abs/2612.15798)|null|
+|**2026-12-09**|**Xing-Audio Technical Report**|Yidan Cao et.al.|[2612.14389](http://arxiv.org/abs/2612.14389)|null|
+|**2026-12-09**|**Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets**|Jie Jin et.al.|[2612.14317](http://arxiv.org/abs/2612.14317)|null|
 |**2026-12-08**|**Streaming Speech Generation over CXL Shared Memory**|Mujahid Al Rafi et.al.|[2612.13683](http://arxiv.org/abs/2612.13683)|null|
-|**2026-12-08**|**Beyond Intelligibility: Minute-Long Lip-to-Speech**|Hayata Yuasa et.al.|[2612.12748](http://arxiv.org/abs/2612.12748)|**[link](https://github.com/yuasaiko/beyond-intelligibility)**|
+|**2026-12-08**|**Beyond Intelligibility: Minute-Long Lip-to-Speech**|Hayata Yuasa et.al.|[2612.12748](http://arxiv.org/abs/2612.12748)|null|
 |**2026-12-08**|**Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction**|Haoshen Wang et.al.|[2612.12745](http://arxiv.org/abs/2612.12745)|null|
 |**2026-12-07**|**Beyond Mel-Spectrograms: Continuous Codec Latents as Acoustic Targets for Alignment-Free Flow-Matching TTS**|Gauri Tripathi et.al.|[2612.12071](http://arxiv.org/abs/2612.12071)|null|
 |**2026-12-05**|**SkyAudio-V1: Full-Scene Audio Understanding, Generation, and Editing**|Guibin Chen et.al.|[2612.11830](http://arxiv.org/abs/2612.11830)|null|
