@@ -1,4 +1,4 @@
-## Updated on 2026.12.14
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -106,13 +106,13 @@
 |**2026-11-05**|**Automatic keyphrase extraction and annotation: modern theoretical approaches and practical solutions for text and speech**|Daria Guseva et.al.|[2611.08006](http://arxiv.org/abs/2611.08006)|null|
 |**2026-11-04**|**Ruby-OPD: Enhancing Pronunciation Controllability and Accuracy for Flow-Matching Text-to-Speech via On-Policy Distillation**|Rui Hu et.al.|[2611.06403](http://arxiv.org/abs/2611.06403)|null|
 |**2026-11-03**|**VIPBench: A Human-Aligned Benchmark for Voice Identity Perception in the Age of Voice Cloning**|Xudong Tang et.al.|[2611.05638](http://arxiv.org/abs/2611.05638)|null|
-|**2026-11-03**|**Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems**|Pengfei Zhou et.al.|[2611.05275](http://arxiv.org/abs/2611.05275)|null|
+|**2026-11-03**|**Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems**|Pengfei Zhou et.al.|[2611.05275](http://arxiv.org/abs/2611.05275)|**[link](https://github.com/InfRec-Cardinal/route-anything)**|
 |**2026-11-03**|**AI for eGovernance: Leveraging Language Technologies For Digital Inclusion**|Cynthia Jayne Amol et.al.|[2611.04820](http://arxiv.org/abs/2611.04820)|null|
 |**2026-11-03**|**Detector-Guided Vocoder Training for Adversarial Text-to-Speech Synthesis**|Jiayan Cui et.al.|[2611.04511](http://arxiv.org/abs/2611.04511)|null|
 |**2026-11-03**|**Do Multi-Turn Conversational Capabilities Carry Over from Text to Speech? A Parallel Multilingual Benchmark**|Jiaming Zhou et.al.|[2611.04390](http://arxiv.org/abs/2611.04390)|null|
 |**2026-11-03**|**TTSonic: A Unified Framework for Composable and Controllable Speech Generation**|Zhedong Zhang et.al.|[2611.04282](http://arxiv.org/abs/2611.04282)|null|
 |**2026-10-31**|**NepTTS-Bench: Native-Speaker Benchmarking and NepaliMOS for Nepali Text-to-Speech**|Ashish Thapa et.al.|[2611.03718](http://arxiv.org/abs/2611.03718)|null|
-|**2026-11-02**|**Zero-Shot Voice Cloning for Synthetic Data Augmentation in Children's ASR**|Mohammad Mohsen Goodarzi et.al.|[2611.03050](http://arxiv.org/abs/2611.03050)|null|
+|**2026-11-02**|**Zero-Shot Voice Cloning for Synthetic Data Augmentation in Children's ASR**|Mohammad Mohsen Goodarzi et.al.|[2611.03050](http://arxiv.org/abs/2611.03050)|**[link](https://github.com/bjdqkn/page-03050c68c29fa52bb2611c7a)**|
 |**2026-10-29**|**Nedimo: An Evidence-Grounded Multilingual Pipeline for AI-Generated Sleep Stories**|Georgios Makridis et.al.|[2610.40970](http://arxiv.org/abs/2610.40970)|null|
 |**2026-10-29**|**What Makes a Good Audio Prompt for Zero-Shot TTS? Learning Prompt Selection from Synthesis Outcomes**|Arnon Turetzky et.al.|[2610.40372](http://arxiv.org/abs/2610.40372)|null|
 |**2026-10-29**|**EmpDPO: Enabling Emphasis Control in TTS via Direct Preference Optimization**|Haonan Chen et.al.|[2610.39427](http://arxiv.org/abs/2610.39427)|null|
@@ -429,7 +429,7 @@
 |**2026-07-02**|**LuxSQA: Ask Me in Luxembourgish with TTS-Augmented Spoken Question Answering**|Nina Hosseini-Kivanani et.al.|[2607.02763](http://arxiv.org/abs/2607.02763)|null|
 |**2026-07-02**|**GRAFT: Grafted Reference Audio for Fine-grained Pronunciation in Zero-shot Text-to-Speech**|Antonis Asonitis et.al.|[2607.02633](http://arxiv.org/abs/2607.02633)|null|
 |**2026-07-02**|**VisionAId: An Offline-First Multimodal Android Assistant for People with Visual Impairment, Featuring Personalized Object Retrieval**|Cristian-Gabriel Florea et.al.|[2607.02371](http://arxiv.org/abs/2607.02371)|null|
-|**2026-07-02**|**Towards a Phonology-Informed Evaluation of Multilingual TTS**|Sneha Ray Barman et.al.|[2607.01965](http://arxiv.org/abs/2607.01965)|null|
+|**2026-07-02**|**Towards a Phonology-Informed Evaluation of Multilingual TTS**|Sneha Ray Barman et.al.|[2607.01965](http://arxiv.org/abs/2607.01965)|**[link](https://github.com/snehagitrep/TTSEvalVH_interspeech2026)**|
 |**2026-07-02**|**Enhancing Acoustic-to-Articulatory Inversion with Multi-Target Pretraining for Low-Resource Settings**|Jesuraj Bandekar et.al.|[2607.01594](http://arxiv.org/abs/2607.01594)|null|
 |**2026-07-01**|**A Geometric Perspective on Composable Emotion Steering in Text-to-Speech Models**|Siyi Wang et.al.|[2607.00946](http://arxiv.org/abs/2607.00946)|null|
 |**2026-07-01**|**Enhancing Flow Matching with A Unified Guidance Framework for Efficient and Robust Speech Synthesis**|Zuda Yu et.al.|[2607.00363](http://arxiv.org/abs/2607.00363)|**[link](https://github.com/yuzuda283/unified-guidance-flow-matching)**|
@@ -2370,5 +2370,5 @@
 |**2019-05-22**|**Effective parameter estimation methods for an ExcitNet model in generative text-to-speech systems**|Ohsung Kwon et.al.|[1905.08486](http://arxiv.org/abs/1905.08486)|null|
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 
-<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
