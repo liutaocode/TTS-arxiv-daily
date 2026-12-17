@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,10 +11,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-14**|**Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models**|Changhao Pan et.al.|[2612.22854](http://arxiv.org/abs/2612.22854)|**[link](https://github.com/MM-Speech/AudioGram)**|
+|**2026-12-14**|**Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models**|Changhao Pan et.al.|[2612.22854](http://arxiv.org/abs/2612.22854)|null|
 |**2026-12-14**|**TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video**|Minh-Huy Tran et.al.|[2612.22770](http://arxiv.org/abs/2612.22770)|null|
 |**2026-12-14**|**BED: Boundary and Expansion Driven Framework for Accelerating Speech Generation**|Dongfu Song et.al.|[2612.21896](http://arxiv.org/abs/2612.21896)|null|
-|**2026-12-14**|**AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech**|Hankun Wang et.al.|[2612.21839](http://arxiv.org/abs/2612.21839)|**[link](https://github.com/X-LANCE/AFTER)**|
+|**2026-12-14**|**AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech**|Hankun Wang et.al.|[2612.21839](http://arxiv.org/abs/2612.21839)|null|
 |**2026-12-14**|**EchoSeal: Robust Message-Conditioned Generative Speech Watermarking across Frozen Neural Vocoders**|Jihao Hou et.al.|[2612.21367](http://arxiv.org/abs/2612.21367)|null|
 |**2026-12-13**|**Hojo-TTS-Light V2 Technical Report**|Feipeng Wang et.al.|[2612.20795](http://arxiv.org/abs/2612.20795)|null|
 |**2026-12-13**|**LISTEN: A General Listwise Speech Reward Model with Test-Time Position Debiasing**|Songcheng Xu et.al.|[2612.20609](http://arxiv.org/abs/2612.20609)|null|
