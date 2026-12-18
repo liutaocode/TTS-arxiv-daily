@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -11,6 +11,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling**|Shihao Xu et.al.|[2612.28948](http://arxiv.org/abs/2612.28948)|null|
 |**2026-12-16**|**Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**|Shihao Xu et.al.|[2612.27068](http://arxiv.org/abs/2612.27068)|null|
 |**2026-12-14**|**Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models**|Changhao Pan et.al.|[2612.22854](http://arxiv.org/abs/2612.22854)|**[link](https://github.com/MM-Speech/AudioGram)**|
 |**2026-12-14**|**TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video**|Minh-Huy Tran et.al.|[2612.22770](http://arxiv.org/abs/2612.22770)|null|
