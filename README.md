@@ -14,11 +14,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony**|Ilyos Khujayarov et.al.|[2612.34401](http://arxiv.org/abs/2612.34401)|null|
+|**2026-12-21**|**SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment**|Heng-Jui Chang et.al.|[2612.34272](http://arxiv.org/abs/2612.34272)|null|
+|**2026-12-20**|**RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing**|Waris Quamer et.al.|[2612.33701](http://arxiv.org/abs/2612.33701)|null|
+|**2026-12-20**|**PATHOS-TTS: Path-Specific Causal Emotion Editing Through Instruction Planning and Native Acoustic Conditioning**|Zixun Sun et.al.|[2612.33294](http://arxiv.org/abs/2612.33294)|null|
 |**2026-12-19**|**Where Does Word Error Rate Improve? A Prompt-Level Audit of Mathematics Narration in Senegalese French**|Papa Séga Wade et.al.|[2612.32234](http://arxiv.org/abs/2612.32234)|null|
 |**2026-12-18**|**Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation**|Haoyuan Yang et.al.|[2612.30247](http://arxiv.org/abs/2612.30247)|null|
 |**2026-12-17**|**Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling**|Shihao Xu et.al.|[2612.28948](http://arxiv.org/abs/2612.28948)|null|
 |**2026-12-16**|**Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning**|Shihao Xu et.al.|[2612.27068](http://arxiv.org/abs/2612.27068)|null|
-|**2026-12-14**|**Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models**|Changhao Pan et.al.|[2612.22854](http://arxiv.org/abs/2612.22854)|**[link](https://github.com/MM-Speech/AudioGram)**|
+|**2026-12-14**|**Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models**|Changhao Pan et.al.|[2612.22854](http://arxiv.org/abs/2612.22854)|null|
 |**2026-12-14**|**TEMPO-P: Evidence-Aware Temporal Path Optimization for Ordered Multimodal Event Retrieval in Video**|Minh-Huy Tran et.al.|[2612.22770](http://arxiv.org/abs/2612.22770)|null|
 |**2026-12-14**|**BED: Boundary and Expansion Driven Framework for Accelerating Speech Generation**|Dongfu Song et.al.|[2612.21896](http://arxiv.org/abs/2612.21896)|null|
 |**2026-12-14**|**AFTER: Intrinsic Alignment Feedback for Robust and Alignment-Aware Text-to-Speech**|Hankun Wang et.al.|[2612.21839](http://arxiv.org/abs/2612.21839)|null|
