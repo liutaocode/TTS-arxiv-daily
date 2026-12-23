@@ -1,4 +1,4 @@
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,6 +14,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**|Ahmed Sheikh et.al.|[2612.36904](http://arxiv.org/abs/2612.36904)|null|
+|**2026-12-22**|**RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**|Seungbeom Kim et.al.|[2612.36890](http://arxiv.org/abs/2612.36890)|null|
+|**2026-12-22**|**FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis**|Yueyi Chen et.al.|[2612.36760](http://arxiv.org/abs/2612.36760)|null|
+|**2026-12-22**|**CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue**|Yun Hong et.al.|[2612.36528](http://arxiv.org/abs/2612.36528)|**[link](https://github.com/ictnlp/CueDuet)**|
+|**2026-12-21**|**One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection**|Surya Subramani et.al.|[2612.35993](http://arxiv.org/abs/2612.35993)|null|
 |**2026-12-21**|**Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony**|Ilyos Khujayarov et.al.|[2612.34401](http://arxiv.org/abs/2612.34401)|null|
 |**2026-12-21**|**SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment**|Heng-Jui Chang et.al.|[2612.34272](http://arxiv.org/abs/2612.34272)|null|
 |**2026-12-20**|**RAFT-Edit: Relative-Attribute Rectified Flow for Static Speaker Trait Editing**|Waris Quamer et.al.|[2612.33701](http://arxiv.org/abs/2612.33701)|null|
@@ -2388,5 +2393,5 @@
 |**2019-05-22**|**Effective parameter estimation methods for an ExcitNet model in generative text-to-speech systems**|Ohsung Kwon et.al.|[1905.08486](http://arxiv.org/abs/1905.08486)|null|
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 
-<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
 
