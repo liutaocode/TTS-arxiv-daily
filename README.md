@@ -15,8 +15,9 @@
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
 |**2026-12-22**|**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**|Ahmed Sheikh et.al.|[2612.36904](http://arxiv.org/abs/2612.36904)|null|
-|**2026-12-22**|**RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**|Seungbeom Kim et.al.|[2612.36890](http://arxiv.org/abs/2612.36890)|null|
+|**2026-12-22**|**RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**|Seungbeom Kim et.al.|[2612.36890](http://arxiv.org/abs/2612.36890)|**[link](https://github.com/slpr-lab/RAPID)**|
 |**2026-12-22**|**FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis**|Yueyi Chen et.al.|[2612.36760](http://arxiv.org/abs/2612.36760)|null|
+|**2026-12-22**|**Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features**|Magdalena Gołębiowska et.al.|[2612.36670](http://arxiv.org/abs/2612.36670)|null|
 |**2026-12-22**|**CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue**|Yun Hong et.al.|[2612.36528](http://arxiv.org/abs/2612.36528)|**[link](https://github.com/ictnlp/CueDuet)**|
 |**2026-12-21**|**One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection**|Surya Subramani et.al.|[2612.35993](http://arxiv.org/abs/2612.35993)|null|
 |**2026-12-21**|**Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony**|Ilyos Khujayarov et.al.|[2612.34401](http://arxiv.org/abs/2612.34401)|null|
