@@ -1,4 +1,4 @@
-## Updated on 2026.12.23
+## Updated on 2026.12.24
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -14,11 +14,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where It Cannot**|Zeyad Asayed et.al.|[2612.38800](http://arxiv.org/abs/2612.38800)|null|
+|**2026-12-23**|**Caesura 1.3: Adapting Conversational Text-to-Speech to Kazakh, Russian, and Code-Switched Speech**|Bagzhan Karl et.al.|[2612.38790](http://arxiv.org/abs/2612.38790)|null|
+|**2026-12-23**|**LeanTTS: Compact Zero-Shot Text-to-Speech for Real-Time Streaming**|Xin Jin et.al.|[2612.38755](http://arxiv.org/abs/2612.38755)|null|
+|**2026-12-23**|**ExpCritic: A Human-Aligned Judge Model for Speech Expressiveness via Bidirectional Synthetic Preference Augmentation**|Runchuan Ye et.al.|[2612.38581](http://arxiv.org/abs/2612.38581)|**[link](https://github.com/expcritic/ExpCritic-demo)**|
+|**2026-12-23**|**The VoicePrivacy 2026 Challenge: Advancing Privacy and Utility in Multilingual Voice Anonymization**|Xiaoxiao Miao et.al.|[2612.38528](http://arxiv.org/abs/2612.38528)|null|
 |**2026-12-22**|**HikmaProf: Design and Evaluation of an Integrated Generative AI Framework for Automated Multimodal Educational Content Generation**|Ahmed Sheikh et.al.|[2612.36904](http://arxiv.org/abs/2612.36904)|null|
-|**2026-12-22**|**RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**|Seungbeom Kim et.al.|[2612.36890](http://arxiv.org/abs/2612.36890)|**[link](https://github.com/slpr-lab/RAPID)**|
+|**2026-12-22**|**RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech**|Seungbeom Kim et.al.|[2612.36890](http://arxiv.org/abs/2612.36890)|null|
 |**2026-12-22**|**FineCtrl-TTS: Fine-Grained Evaluation and Control for Customer-Service Speech Synthesis**|Yueyi Chen et.al.|[2612.36760](http://arxiv.org/abs/2612.36760)|null|
 |**2026-12-22**|**Right Tool for the Right Task: Detecting Emotive Deepfakes using Emotive Features**|Magdalena Gołębiowska et.al.|[2612.36670](http://arxiv.org/abs/2612.36670)|null|
-|**2026-12-22**|**CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue**|Yun Hong et.al.|[2612.36528](http://arxiv.org/abs/2612.36528)|**[link](https://github.com/ictnlp/CueDuet)**|
+|**2026-12-22**|**CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue**|Yun Hong et.al.|[2612.36528](http://arxiv.org/abs/2612.36528)|null|
 |**2026-12-21**|**One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection**|Surya Subramani et.al.|[2612.35993](http://arxiv.org/abs/2612.35993)|null|
 |**2026-12-21**|**Low-Latency Uzbek Speech Synthesis in the 2026 Latin Alphabet: VITS Trained on a Punctuation-Free, Pause-Segmented Corpus and Its Deployment for Telephony**|Ilyos Khujayarov et.al.|[2612.34401](http://arxiv.org/abs/2612.34401)|null|
 |**2026-12-21**|**SLS: Structured Local Supervision for Fine-Grained Speech-Text Alignment**|Heng-Jui Chang et.al.|[2612.34272](http://arxiv.org/abs/2612.34272)|null|
@@ -2394,5 +2399,5 @@
 |**2019-05-22**|**Effective parameter estimation methods for an ExcitNet model in generative text-to-speech systems**|Ohsung Kwon et.al.|[1905.08486](http://arxiv.org/abs/1905.08486)|null|
 |**2017-09-26**|**Statistical Parametric Speech Synthesis Incorporating Generative Adversarial Networks**|Yuki Saito et.al.|[1709.08041](http://arxiv.org/abs/1709.08041)|null|
 
-<p align=right>(<a href=#updated-on-20261223>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261224>back to top</a>)</p>
 
